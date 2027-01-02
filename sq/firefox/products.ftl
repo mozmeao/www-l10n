@@ -93,4 +93,5 @@ firefox-products-learn-more-about-mozilla-ads = Mësoni më tepër rreth { -bran
 ## Firefox for Enterprise
 
 firefox-products-firefox-enterprise = { -brand-name-firefox-enterprise }
+firefox-products-firefox-enterprise-desc = Vini në punë, administroni dhe siguroni { -brand-name-firefox }-in nëpër entin tuaj, me kontrolle rregullash shkalle ndërmarrjeje.
 firefox-products-learn-more-about-firefox-enterprise = Mësoni më tepër rreth { -brand-name-firefox-enterprise }
