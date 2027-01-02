@@ -65,6 +65,7 @@ m24-home-get-started-now = Fillojani tani
 # Used as an accessible text alternative for an image
 m24-home-alt-ventures = Folës në skenë me stema produktesh të ndryshëm.
 m24-home-mozilla-ventures = { -brand-name-mozilla-ventures }
+m24-home-mozilla-data-collective = { -brand-name-mozilla } Data Collective
 m24-home-join-today = Ejani që sot
 m24-home-agent-platform = Platformë Agjenti
 

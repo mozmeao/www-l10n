@@ -62,6 +62,13 @@ manifesto-details-use-the-mozilla = do të përdorim burimet e { -brand-name-moz
 manifesto-details-promote-models = do të nxisim modele krijimi vlerash ekonomike për të mirën publike; dhe
 manifesto-details-promote-the-mozilla = do të nxisim përhapjen e parimeve të Manifestit { -brand-name-mozilla } në diskursin publik dhe brenda vetë industrisë së Internetit.
 manifesto-written-in-2007 = Manifesti i { -brand-name-mozilla }-s, i shkruar më 2007-n, përvijon parimet tona bazë. Premtimi për një Internet të Shëndetshëm qe shkruar si një shtesë te Manifesti më 2017-n, për të pasqyruar përkushtimin tonë të thellë për të garantuar se interneti u shërben nevojave të njerëzimit në tërësi. Të dy këta dokumente tok udhëheqin krejt punën nëpër { -brand-name-mozilla } — ç’ndërtojmë, ç’financojmë dhe si punojmë tok si një bashkësi.
+manifesto-mozillas-pledge = Premtimi i { -brand-name-mozilla }-s
+manifesto-we-need-you = Na Duheni, Që të Shtyjmë Më Tej Manifestin
+manifesto-if-you-share-this-goal-v2 = Nëse keni të njëjtin synim, na e bëni të ditur se si mund të ndihmojmë.
+# Variables:
+#   $firefox_link (url) - link to https://www.firefox.com/
+#   $thunderbird_link (url) - link to https://www.thunderbird.net/
+manifesto-we-make-firefox-and-thunderbird = Dhe, sigurisht, prodhojmë <a { $firefox_link }>{ -brand-name-firefox }-in</a> dhe <a { $thunderbird_link }>{ -brand-name-thunderbird }-in</a>. Krejt kjo synon të ndihmojë njerëzit ta bëjnë internetin një vend të shëndetshëm.
 
 ## Obsolete strings (expire 2026-09-10)
 
