@@ -86,6 +86,7 @@ firefox-products-learn-more-about-otari = Mësoni më tepër rreth { -brand-name
 ## Mozilla Ads
 
 firefox-products-mozilla-ads = { -brand-name-mozilla-ads }
+firefox-products-mozilla-ads-desc = Shtojini besim investimit tuaj në reklama. Do t’ju lidhim me mbi 210 milionë përdorues përzgjedhës, të vëmendshëm dhe besnikë ndaj markash.
 firefox-products-extend-your-reach = Zgjeroni publikun tuaj
 firefox-products-learn-more-about-mozilla-ads = Mësoni më tepër rreth { -brand-name-mozilla-ads }
 
