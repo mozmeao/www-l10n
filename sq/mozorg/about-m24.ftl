@@ -24,9 +24,13 @@ m24-about-read-our-manifesto = Lexoni manifestin tonë
 # Used as an accessible text alternative for an image
 m24-about-a-group-of = Një grup mendimtarësh ulur në një rreth përdhe duke shkëmbyer ide.
 m24-about-advocate = Mbroni
+m24-about-we-advocate-for = Ne luftojmë për produkte më të mira, duke bërë përgjegjës qeveri dhe korporata teknologjike për çfarë krijojnë.
 m24-about-research = Kërkim
+m24-about-we-uncover-insights = Ne zbulojmë prirje, bëjmë fushatë për të përmirësuar produkte dhe nxisim politika që përfaqësojnë interesat tuaja.
 m24-about-build = Montim
+m24-about-we-build-products-v2 = Ndërtojmë produkte që ju vënë ju në kontroll — të tillë si { -brand-name-firefox }, etj.
 m24-about-fund = Financim
+m24-about-we-fund-and = Financojmë dhe investojmë në njerëz dhe përpjekje që shpien teknologjinë, internetin dhe IA-në në drejtimin e duhur.
 
 ## News
 
